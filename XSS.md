@@ -54,7 +54,6 @@ _2. Finally, click on **Delete.**_
 
 Note: If you want to protect against this vulnerability, you must follow this wiki: [Protection xss](https://github.com/FrameworksSecurity/SpringWithProtection/wiki/XSS)
 
-
 ## XSS Vulnerability
 
 Spring Boot is using thymeleaf as template engine, the one we are using is "**th:utext**" (Line 14 and 16) which doesn't escape the value given to the HTML form, therefore, this web application cannot be protected against XSS attacks.
