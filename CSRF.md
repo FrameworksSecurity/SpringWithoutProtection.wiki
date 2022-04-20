@@ -68,4 +68,4 @@ _2c. Click on "**post.**"_
 
 ## CSRF Vulnerability 
 
-Spring Boot doesn't use to come with automatical protection against CSRF attacks, so you need to install specialized libraries, add files, dependencies, etc... if you want to see the protection, go to [CSRF Protection Spring Boot](https://github.com/FrameworksSecurity/SpringWithProtection/wiki/CSRF)
+Spring Boot doesn't use to come with automatical protection against CSRF attacks, so you need to install specialized libraries, add files, dependencies, etc... if you want to see the protection, go to [CSRF Protection Spring Boot](https://github.com/FrameworksSecurity/SpringWithProtection/wiki/CSRF).
