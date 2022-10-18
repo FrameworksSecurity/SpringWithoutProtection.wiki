@@ -14,15 +14,15 @@ _In this section, you will learn how to hack a Database through a post-type appl
 
 `'); ALTER TABLE post RENAME hacked; (SELECT * FROM post where '1'='1`
 
-<a href="https://ibb.co/jfZKwfJ"><img src="https://i.ibb.co/W5p9z5V/Express-1.jpg" alt="Express-1" border="0"></a>
+<a href="https://ibb.co/4mMs037"><img src="https://i.ibb.co/tmcZ1F4/Spring-1.jpg" alt="Spring-1" border="0"></a>
 
 5. Click on "Submit".
 
-<a href="https://ibb.co/6YTyNBG"><img src="https://i.ibb.co/qBcDx5h/Express-1-unprotected.jpg" alt="Express-1-unprotected" border="0"></a>
+<a href="https://ibb.co/LgdzmSg"><img src="https://i.ibb.co/rp2GYkp/Spring-1-unprotected.jpg" alt="Spring-1-unprotected" border="0"></a>
 
 5.5 If you check the CLI (Command-Line Interface) where the WA was executed you'll see this:
 
-<a href="https://ibb.co/SKwwYMx"><img src="https://i.ibb.co/7GttMZz/Express-1-5-unprotectedpng.png" alt="Express-1-5-unprotectedpng" border="0"></a>
+<a href="https://ibb.co/Fx6d3Hp"><img src="https://i.ibb.co/3r1PdRK/Spring-1-5-unprotectedpng.png" alt="Spring-1-5-unprotectedpng" border="0"></a>
 
 As you can see, there was an error in saving the data because the Web Application has shown that table "**posts**" doesn't exist because you had entered a SQL query to change the "posts" name to "hacked", this is a big and risky problem because the information was saved there before, by entering that SQL query you had made unable to save information from POSTS section. If you try to refresh the page, you will see the same error "**A table was not found**".
 
