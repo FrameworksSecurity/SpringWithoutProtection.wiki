@@ -4,15 +4,15 @@ _In this section, you will learn how to hack a Database through a post-type appl
 
 1. Make sure Wampserver or Xampp is running.
 
-2. Copy this link on your browser: _http://127.0.0.1:8000_ (Refresh if you're already on this page).
+2. Copy this link on your browser: _http://127.0.0.1:8080_ (Refresh if you're already on this page).
 
-3. Click on the **posts section** or the "**POSTS**" tab.
+3. Click on the **posts section** or "**POSTS**" tab.
 
-<a href="https://ibb.co/k1RWmDc"><img src="https://i.ibb.co/FVSjHY7/express1.png" alt="express1" border="0"></a>
+<a href="https://ibb.co/gZfZmnn"><img src="https://i.ibb.co/Kxfxb11/springxssunpro1.png" alt="springxssunpro1" border="0"></a>
 
 4. Write whatever you want on the Title field and copy the following code on the Description field:
 
-`'); ALTER TABLE posts RENAME hacked; (SELECT * FROM posts WHERE '1'='1`
+`'); ALTER TABLE post RENAME hacked; (SELECT * FROM post where '1'='1`
 
 <a href="https://ibb.co/jfZKwfJ"><img src="https://i.ibb.co/W5p9z5V/Express-1.jpg" alt="Express-1" border="0"></a>
 
