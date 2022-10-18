@@ -24,7 +24,7 @@ _In this section, you will learn how to hack a Database through a post-type appl
 
 <a href="https://ibb.co/Fx6d3Hp"><img src="https://i.ibb.co/3r1PdRK/Spring-1-5-unprotectedpng.png" alt="Spring-1-5-unprotectedpng" border="0"></a>
 
-As you can see, there was an error in saving the data because the Web Application has shown that table "**posts**" doesn't exist because you had entered a SQL query to change the "posts" name to "hacked", this is a big and risky problem because the information was saved there before, by entering that SQL query you had made unable to save information from POSTS section. If you try to refresh the page, you will see the same error "**A table was not found**".
+As you can see, there was an error in saving the data because the Web Application has shown that table "**post**" doesn't exist, because you had entered a SQL query to change the "post" name to "hacked", this is a big and risky problem because the information was saved there before, by entering that SQL query you had made unable to save information from POSTS section.
 
 ## Checking Database
 
@@ -32,15 +32,15 @@ As you can see, there was an error in saving the data because the Web Applicatio
 
 _1a. Expand "**blog.**"_
 
-_1b. Expand "**blog_express.**"_
+_1b. Expand "**blog_spring.**"_
 
-<a href="https://ibb.co/rsfFbZ7"><img src="https://i.ibb.co/ySBdh8f/Express-2-unprotectedpng.png" alt="Express-2-unprotectedpng" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/3NChQwm/Spring-2-unprotected.jpg" alt="Spring-2-unprotected" border="0"></a>
 
-_**The table "posts" has been changed to "hacked".**_
+_**The table "post" has been changed to "hacked".**_
 
 _2. Click on "**hacked**" table._
 
-<a href="https://ibb.co/p2WT7bQ"><img src="https://i.ibb.co/kK3T75J/Express-3-unprotected.jpg" alt="Express-3-unprotected" border="0"></a>
+<a href="https://ibb.co/Ht9F2w4"><img src="https://i.ibb.co/D9jVbcW/Spring-3-unprotected.jpg" alt="Spring-3-unprotected" border="0"></a>
 
 **_You just see the data on Description Field is empty, which means that the SQL query that you had sent from the form was executed and altered the database structure. Now it's time to change the table name manually._**
 
@@ -48,18 +48,18 @@ _2. Click on "**hacked**" table._
 
 <a href="https://ibb.co/VgXtTWp"><img src="https://i.ibb.co/QPsfMFj/sqlinjectionunprotected4.png" alt="sqlinjectionunprotected4" border="0"></a>
 
-4. Scroll down until you see "**Table Options**", change the name "hacked" to "**posts**" and click on the "Go" button.
+4. Scroll down until you see "**Table Options**", change the name "hacked" to "**post**" and click on the "Go" button.
 
-<a href="https://ibb.co/2NSW1gP"><img src="https://i.ibb.co/KwDbpF7/Express-4-unprotectedpng.png" alt="Express-4-unprotectedpng" border="0"></a>
+<a href="https://ibb.co/MZLLf3y"><img src="https://i.ibb.co/VJ88xP0/Spring-5-unprotectedpng.png" alt="Spring-5-unprotectedpng" border="0"></a>
 
-_Now you have fixed the problem with the table name, check the database "**blog_express**" or go to "http://127.0.0.1:8000/posts"._
+_Now you have fixed the problem with the table name, check the database "**blog_spring**" or go to "http://127.0.0.1:8080/posts"._
 
 ## SQL Injection Vulnerability
 
-Sequelize offers automatic protection against SQL Injection, but it may be vulnerable if we use Raw Expressions and configure the Database Connection. First, we add a feature on Database Connection called _multipleStatements:true_. [src-> db-> sequelize.ts-> (Line 14)](https://github.com/FrameworksSecurity/ExpressWithoutProtection/blob/master/src/db/sequelize.ts).
+For this project, we used a library named _java.sql.Connection_ to establish a Database Connection and added a feature in that Connection called _allowMultiQueries=true_. [src-> main-> resources-> application.properties (Line 2)](https://github.com/FrameworksSecurity/SpringWithoutProtection/blob/master/src/main/resources/application.properties).
 
-<a href="https://ibb.co/j3zcQsj"><img src="https://i.ibb.co/0YKg6vz/Express-5-unprotected.jpg" alt="Express-5-unprotected" border="0"></a>
+<a href="https://ibb.co/FJ9LrQV"><img src="https://i.ibb.co/tcSTG0X/Spring-6-unprotectedpng.png" alt="Spring-6-unprotectedpng" border="0"></a>
 
-Next, we used the method _sequelize.query()_ to save data. you can check it on [src-> controllers-> PostController.ts-> (Lines 49 and 50)](https://github.com/FrameworksSecurity/ExpressWithoutProtection/blob/master/src/controllers/PostController.ts).
+Next, we used the methods _createStatement()_ and _executeUpdate()_ to save data. you can check it on [src-> main-> java-> com-> mvcblogs-> blog-> controllers-> PostController.java-> (Line 85)](https://github.com/FrameworksSecurity/SpringWithoutProtection/blob/master/src/main/java/com/mvcblogs/blog/controllers/PostController.java).
 
-<a href="https://ibb.co/C6nL6Ss"><img src="https://i.ibb.co/XDzHDGk/Express-6-unprotectedpng.png" alt="Express-6-unprotectedpng" border="0"></a>
+<a href="https://ibb.co/Wn59V1p"><img src="https://i.ibb.co/PxjpD8z/Spring-7-unprotectedpng.png" alt="Spring-7-unprotectedpng" border="0"></a>
